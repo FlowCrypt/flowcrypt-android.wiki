@@ -23,7 +23,7 @@ API calls:
  * POST /help/uninstall 			# User just uninstalled a client app
  * POST /help/feedback 			# Send feedback to devs
  * POST /help/error 			# Client error reporting
- * POST /update/firefox 			# Firefox plugin update manifest
+ * GET /update/firefox 			# Firefox plugin update manifest
 
 
 ###############   LINK function calls   ##################
