@@ -1,4 +1,4 @@
-Basics: [[general goal + auth]], [[explaining screens]]
+Basics: [[general goal]], [[explaining screens]]
 
 APIs: [[attester.cryptup.io]], [[api.cryptup.io]]
 
