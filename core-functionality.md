@@ -2,7 +2,7 @@ The goal will be to create a very minimal e-mail client that does absolute basic
 
 Setup (simplified):
 1. [[select google account and authorize user through oAuth]]
-1. load private key
+1. [[load private key from backup]]
 1. ask for pass phrase and verify that it matches the key
 
 Inbox:
