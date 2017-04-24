@@ -8,6 +8,8 @@ Basic functionality that we need to implement (on model/API level) is:
 * IMAP: get list of messages based on some criteria such as `Subject`, `From`, `To`, `Date` and so on (will specify later)
 * IMAP: retrieve a specific message (without attachments)
 * IMAP: retrieve attachments for a specific message (I don't know how IMAP works but I hope it can be done separately)
+* IMAP: move message to trash
+* IMAP: archive a message
 * SMTP: send an email. For this, you will be using [[JavaScript functions and specs]] to encode a message in MIME format
 
 
