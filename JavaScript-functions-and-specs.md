@@ -1,6 +1,12 @@
 For now, I have only surfaced the following methods: `str_is_email_valid`, `crypto_key_normalize`, `crypto_message_encrypt`
 
-There are many more and upcoming two weeks I will work on creating a Java interface for all of the useful ones. Here is a list of functions that I think will be useful:
+There are many more and upcoming two weeks I will work on creating a Java interface for all of the useful ones. Here is a list of functions that I think will be useful.
+
+It contains:
+ - string operations
+ - PGP conventions
+ - MIME operations
+ - all cryptography
 
 ```
 str_parse_email,
