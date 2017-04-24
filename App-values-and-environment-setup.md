@@ -17,6 +17,7 @@ Later when it's published and ready, we can rename it to `FlowCrypt: Encrypt Gma
 7) For what dimensions design: We should be able to conveniently cover 90% of devices out there in terms of resolutions and aspect ratio. We should cover at least these two gropups:
  - Hi-Res design: 1920x1080
  - Low-res: 1280x720, 854x480, 800x480,960x540, 1024x600, 1280x800 (responsive)
+
 That way we cover 90% based on http://hwstats.unity3d.com/mobile/display-android.html
 For initial development, we can do only Hi-Res 1920x1080. Once basic functionality is done, we can start working on the Low-res design. I think Low-res will be more work because it needs to be responsive to accommodate 6 slightly different screens, that's why starting with hi-res may make sense - just one resolution to worry about.
 
