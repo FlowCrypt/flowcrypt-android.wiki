@@ -2,7 +2,7 @@ The goal will be to create a very minimal e-mail client that does absolute basic
 
 Setup (simplified):
 1. [[select google account and authorize user through oAuth]]
-2. [[load private key from backup]]
+2. [[load private key from backup]] and verify it with user entered pass phrase
 
 Inbox:
 - load emails from email server using IMAP and display them
