@@ -22,4 +22,4 @@ That way we cover 90% based on http://hwstats.unity3d.com/mobile/display-android
 
 For initial development, we can do only Hi-Res 1920x1080. Once basic functionality is done and we are happy with it, we can start working on the Low-res design. I think Low-res will be more work because it needs to be responsive to accommodate 6 slightly different screens, that's why starting with hi-res may make sense - just one resolution to worry about. Especially in the beginning where design may change based on early user feedback.
 
-8) Do you plan to support the version for tablets? In the (distant) future. For now, it's fine if it just scales up.
+8) Do you plan to support the version for tablets? In the (distant) future. For now, it's fine if it just scales up the mobile design. No need for a special design yet.
