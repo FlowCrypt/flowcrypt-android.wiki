@@ -5,3 +5,5 @@
 [[attester.cryptup.io]]
 
 [[api.cryptup.io]]
+
+[[JavaScript functions and specs]]
