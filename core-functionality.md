@@ -6,8 +6,8 @@ Setup (simplified):
 
 Inbox:
 - load emails from email server using IMAP and display them
-- unread messages in bold color
-- clicking on message will open the message
+- unread (new) messages in bold text
+- clicking on message will open the message and mark it as read
 
 Message:
  - figure out if this is an encrypted or plain text message
