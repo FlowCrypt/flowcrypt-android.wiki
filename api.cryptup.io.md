@@ -179,7 +179,7 @@ POST /help/error  {
 ###############   UPDATE function calls   ##################
 
 
-POST /update/firefox  {
+GET /update/firefox  {
 }, response(200): {
 	"addons" (<type 'dict'>)  # list of supported addon manifests
 }
