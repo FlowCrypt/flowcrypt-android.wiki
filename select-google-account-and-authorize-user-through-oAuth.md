@@ -9,6 +9,7 @@ When the app is installed, it should automatically find out list of email addres
 That is the goal - people who use Gmail should generally not need to enter their email or password. See the screen shots from BlueMail.
 
 See screens below (BlueMail as an example):
+
 ![](https://www.dropbox.com/s/u7fwsycy4wzei3o/Screenshot_20170424-121054.png?dl=1)
 ![](https://www.dropbox.com/s/osn6p6d3vbgex19/Screenshot_20170424-121103.png?dl=1)
 ![](https://www.dropbox.com/s/bicydq9txv0yzxc/Screenshot_20170424-121113.png?dl=1)
