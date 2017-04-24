@@ -1,4 +1,4 @@
-[[general goal]]
+[[general goal, auth, basics]]
 
 [[explaining screens]]
 
