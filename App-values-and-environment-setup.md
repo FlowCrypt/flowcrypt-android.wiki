@@ -12,7 +12,7 @@ Later when it's published and ready, we can rename it to `FlowCrypt: Encrypt Gma
 
 5) max SDK version: Android 7.1/25
 
-6)Support orientation: portrait only. We may add landscape a year later if enough people request it. For now, no need to worry about landscape.
+6) Support orientation: portrait only. We may add landscape a year later if enough people request it. For now, no need to worry about landscape.
 
 7) For what dimensions design: We should be able to conveniently cover 90% of devices out there in terms of resolutions and aspect ratio. We should cover at least these two gropups:
  - Hi-Res design: 1920x1080
