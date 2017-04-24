@@ -1,9 +1,5 @@
-[[general goal, auth, basics]]
+Basics: [[general goal, auth]], [[explaining screens]]
 
-[[explaining screens]]
-
-[[attester.cryptup.io]]
-
-[[api.cryptup.io]]
+APIs: [[attester.cryptup.io]], [[api.cryptup.io]]
 
 [[JavaScript functions and specs]]
