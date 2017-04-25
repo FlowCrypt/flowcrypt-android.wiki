@@ -6,7 +6,7 @@ Later when it's published and ready, we can rename it to `FlowCrypt: Encrypt Gma
 
 2) package name	(com.flowcrypt.email)
 
-3) app icon: for now let's use https://github.com/CryptUp/cryptup-browser/blob/master/chrome/img/logo-128-128-white-green.png
+3) app icon: for now let's use https://github.com/tomholub/cryptup-android-prototype/blob/master/design/logo/flowcrypt-256-256.png later we'll get another logo
 
 4) min SDK version: I'm hoping to include API version 19 KitKat 4.4, as a big chunk of users are still on it. However, if there is a significant and useful functionality missing in v19, we can consider a newer version. For now, let's try to target v19. See https://en.wikipedia.org/wiki/Android_version_history#/media/File:Android_historical_version_distribution_-_vector.svg
 
