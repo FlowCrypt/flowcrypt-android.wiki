@@ -5,6 +5,7 @@ There are many more and upcoming two weeks I will work on creating a Java interf
 It contains: string operations, PGP conventions, MIME operations, all cryptography
 
 ```
+str_is_email_valid
 str_parse_email,
 str_normalize_spaces,
 str_number_format,
