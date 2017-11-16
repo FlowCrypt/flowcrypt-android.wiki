@@ -1,3 +1,36 @@
+# [GMAIL](https://support.google.com/mail/answer/7126229?hl=en)
+
+### Incoming Mail (IMAP) Server
+
+Server - imap.gmail.com
+
+Port - 993
+
+Requires SSL - Yes
+
+### Outgoing Mail (SMTP) Server
+
+Server - smtp.gmail.com
+
+Requires SSL: Yes
+
+Requires TLS: Yes (if available)
+
+Requires Authentication: Yes
+
+Port for SSL: 465
+
+Port for TLS/STARTTLS: 587
+
+### Your login info
+
+Email address - Your full email address (name@domain.com)
+
+Password - Your account's password
+
+***
+
+
 # [Yahoo](https://help.yahoo.com/kb/SLN4075.html)
 
 ### Incoming Mail (IMAP) Server
