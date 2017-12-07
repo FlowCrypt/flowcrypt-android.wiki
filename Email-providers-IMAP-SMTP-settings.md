@@ -1,5 +1,7 @@
 # [GMAIL](https://support.google.com/mail/answer/7126229?hl=en)
 
+Before you are using it go to the page https://myaccount.google.com/u/1/security -> Sign-in & security -> Allow less secure apps: ON (Enable) 
+
 ### Incoming Mail (IMAP) Server
 
 Server - imap.gmail.com
@@ -14,13 +16,9 @@ Server - smtp.gmail.com
 
 Requires SSL: Yes
 
-Requires TLS: Yes (if available)
-
-Requires Authentication: Yes
+Requires Authentication: Yes (The same as IMAP)
 
 Port for SSL: 465
-
-Port for TLS/STARTTLS: 587
 
 ### Your login info
 
