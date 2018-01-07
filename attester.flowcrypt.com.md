@@ -5,7 +5,7 @@ I will explain more details later, for now, below is raw API spec:
 ```
 API documentation
 
-API status (attester.cryptup.io)
+API status (attester.flowcrypt.com)
  * GET /, response 200: {"alive": True}
 
 API calls:
@@ -74,7 +74,7 @@ POST /lookup/email  {
 	[voluntary] "pubkey" (<type 'str'>, None)  # ASCII armored pubkey or null (if single email supplied)
 	[voluntary] "email" (<type 'str'>)  # Requested email (if single email supplied)
 	[voluntary] "attested" (True, False)  # was this email/pubkey attested
-	[voluntary] "has_cryptup" (<type 'bool'>)  # True for cryptup users
+	[voluntary] "has_cryptup" (<type 'bool'>)  # True for flowcrypt users
 	[voluntary] "results" (<type 'list'>)  # List of {pubkey, email, has_cryptup} if list of emails supplied
 	[voluntary] "error" (<type 'str'>)  # Error if cannot get pubkey
 }
