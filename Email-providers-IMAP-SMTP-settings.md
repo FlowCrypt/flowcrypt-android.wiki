@@ -60,7 +60,7 @@ Requires authentication - Yes
 
 ***
 
-# [Outlook](https://support.office.com/en-us/article/POP-and-IMAP-email-settings-for-Outlook-8361e398-8af4-4e97-b147-6c6c4ac95353)
+# [Outlook(Hotmail)](https://support.office.com/en-us/article/POP-and-IMAP-email-settings-for-Outlook-8361e398-8af4-4e97-b147-6c6c4ac95353)
 
 ### Incoming Mail (IMAP) Server
 
