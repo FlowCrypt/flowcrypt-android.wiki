@@ -1,6 +1,6 @@
 Here is a list of the covered cases:
 
-- [x] sending a standard message [StandardComposeGmailApiFlow](https://github.com/FlowCrypt/flowcrypt-android/blob/e67c151630c947b22bcf1a930de41a53c21e94ae/FlowCrypt/src/androidTest/java/com/flowcrypt/email/ui/gmailapi/StandardComposeGmailApiFlow.kt#L43)
+- [x] sending a standard message [StandardComposeGmailApiFlow](https://github.com/FlowCrypt/flowcrypt-android/blob/master/FlowCrypt/src/androidTest/java/com/flowcrypt/email/ui/gmailapi/StandardComposeGmailApiFlow.kt#L43)
 - [x] sending a standard message + attachment
 - [x] sending a standard message + pubkey
 - [x] sending a standard `reply`
