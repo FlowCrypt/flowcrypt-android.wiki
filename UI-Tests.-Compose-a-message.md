@@ -15,3 +15,7 @@ Here is a list of the covered cases:
 - [x] sending encrypted `forward` from standard message with standard attachments(no additional attachments)
 - [x] sending encrypted `forward` from encrypted message with encrypted attachments(no additional attachments)
 - [x] sending password-protected message + encrypted for some recipients by default method
+
+These tests are located at [androidTest/java/com/flowcrypt/email/ui/gmailapi](https://github.com/FlowCrypt/flowcrypt-android/tree/master/FlowCrypt/src/androidTest/java/com/flowcrypt/email/ui/gmailapi)
+
+All these tests can be run at once by executing [ComposeGmailFlowSuite](https://github.com/FlowCrypt/flowcrypt-android/blob/5e16df8c85b868e70726bea119e05614014ca30b/FlowCrypt/src/androidTest/java/com/flowcrypt/email/ui/suites/ComposeGmailFlowSuite.kt#L31)
