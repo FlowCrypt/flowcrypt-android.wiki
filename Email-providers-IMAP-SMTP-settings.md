@@ -1,6 +1,7 @@
-# [GMAIL](https://support.google.com/mail/answer/7126229?hl=en)
+# [GMAIL](https://support.google.com/mail/answer/7126229?hl=en)(Deprecated)
+We've migrated to use `Gmail API` for all Gmail users. First of all, it should be used **JUST FOR TESTING** as it is not secure.
 
-Before you are using it go to the page https://myaccount.google.com/u/1/security and disable two-factor auth -> Sign-in & security -> Allow less secure apps: ON (Enable) 
+Before you use it go to the page https://myaccount.google.com/u/1/security and disable two-factor auth -> Sign-in & security -> Allow less secure apps: ON (Enable) 
 
 ### Incoming Mail (IMAP) Server
 
