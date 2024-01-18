@@ -1,20 +1,20 @@
 Here is a list of the covered cases:
 
-- [x] sending a standard message [StandardComposeGmailApiFlow](https://github.com/FlowCrypt/flowcrypt-android/blob/master/FlowCrypt/src/androidTest/java/com/flowcrypt/email/ui/gmailapi/StandardComposeGmailApiFlow.kt#L43)
-- [x] sending a standard message + attachment
-- [x] sending a standard message + pubkey
-- [x] sending a standard `reply`
-- [ ] sending a standard `replyAll`
-- [x] sending standard `forward` from standard message with standard attachments(no additional attachments)
-- [x] sending standard `forward` from encrypted message with encrypted attachments(no additional attachments)
-- [x] sending an encrypted message
-- [x] sending an encrypted message + attachment
-- [x] sending an encrypted message + pubkey
-- [x] sending an encrypted `reply`
-- [ ] sending an encrypted `replyAll`
-- [x] sending encrypted `forward` from standard message with standard attachments(no additional attachments)
-- [x] sending encrypted `forward` from encrypted message with encrypted attachments(no additional attachments)
-- [x] sending password-protected message + encrypted for some recipients by default method
+- [x] sending a standard message [StandardComposeGmailApiFlow](https://github.com/FlowCrypt/flowcrypt-android/blob/master/FlowCrypt/src/androidTest/java/com/flowcrypt/email/ui/gmailapi/StandardComposeGmailApiFlow)
+- [x] sending a standard message + attachment [StandardWithAttachmentsComposeGmailApiFlow](https://github.com/FlowCrypt/flowcrypt-android/blob/master/FlowCrypt/src/androidTest/java/com/flowcrypt/email/ui/gmailapi/StandardWithAttachmentsComposeGmailApiFlow)
+- [x] sending a standard message + pubkey [StandardWithPublicKeyComposeGmailApiFlow](https://github.com/FlowCrypt/flowcrypt-android/blob/master/FlowCrypt/src/androidTest/java/com/flowcrypt/email/ui/gmailapi/StandardWithPublicKeyComposeGmailApiFlow)
+- [x] sending a standard `reply` [StandardReplyComposeGmailApiFlow](https://github.com/FlowCrypt/flowcrypt-android/blob/master/FlowCrypt/src/androidTest/java/com/flowcrypt/email/ui/gmailapi/StandardReplyComposeGmailApiFlow)
+- [ ] sending a standard `replyAll` [StandardReplyAllComposeGmailApiFlow](https://github.com/FlowCrypt/flowcrypt-android/blob/master/FlowCrypt/src/androidTest/java/com/flowcrypt/email/ui/gmailapi/StandardReplyAllComposeGmailApiFlow)
+- [x] sending standard `forward` from standard message with standard attachments(no additional attachments) [StandardForwardOfStandardMessageWithOriginalAttachmentsComposeGmailApiFlow](https://github.com/FlowCrypt/flowcrypt-android/blob/master/FlowCrypt/src/androidTest/java/com/flowcrypt/email/ui/gmailapi/StandardForwardOfStandardMessageWithOriginalAttachmentsComposeGmailApiFlow)
+- [x] sending standard `forward` from encrypted message with encrypted attachments(no additional attachments) [StandardForwardOfEncryptedMessageWithOriginalAttachmentsComposeGmailApiFlow](https://github.com/FlowCrypt/flowcrypt-android/blob/master/FlowCrypt/src/androidTest/java/com/flowcrypt/email/ui/gmailapi/StandardForwardOfEncryptedMessageWithOriginalAttachmentsComposeGmailApiFlow)
+- [x] sending an encrypted message [EncryptedComposeGmailApiFlow](https://github.com/FlowCrypt/flowcrypt-android/blob/master/FlowCrypt/src/androidTest/java/com/flowcrypt/email/ui/gmailapi/EncryptedComposeGmailApiFlow)
+- [x] sending an encrypted message + attachment [EncryptedWithAttachmentsComposeGmailApiFlow](https://github.com/FlowCrypt/flowcrypt-android/blob/master/FlowCrypt/src/androidTest/java/com/flowcrypt/email/ui/gmailapi/EncryptedWithAttachmentsComposeGmailApiFlow)
+- [x] sending an encrypted message + pubkey [EncryptedWithAttachmentsAndOwnPublicKeyComposeGmailApiFlow](https://github.com/FlowCrypt/flowcrypt-android/blob/master/FlowCrypt/src/androidTest/java/com/flowcrypt/email/ui/gmailapi/EncryptedWithAttachmentsAndOwnPublicKeyComposeGmailApiFlow)
+- [x] sending an encrypted `reply` [EncryptedReplyComposeGmailApiFlow](https://github.com/FlowCrypt/flowcrypt-android/blob/master/FlowCrypt/src/androidTest/java/com/flowcrypt/email/ui/gmailapi/EncryptedReplyComposeGmailApiFlow)
+- [ ] sending an encrypted `replyAll` [EncryptedReplyAllComposeGmailApiFlow](https://github.com/FlowCrypt/flowcrypt-android/blob/master/FlowCrypt/src/androidTest/java/com/flowcrypt/email/ui/gmailapi/EncryptedReplyAllComposeGmailApiFlow)
+- [x] sending encrypted `forward` from standard message with standard attachments(no additional attachments) [EncryptedForwardOfStandardMessageWithOriginalAttachmentsComposeGmailApiFlow](https://github.com/FlowCrypt/flowcrypt-android/blob/master/FlowCrypt/src/androidTest/java/com/flowcrypt/email/ui/gmailapi/EncryptedForwardOfStandardMessageWithOriginalAttachmentsComposeGmailApiFlow)
+- [x] sending encrypted `forward` from encrypted message with encrypted attachments(no additional attachments) [EncryptedForwardOfEncryptedMessageWithOriginalAttachmentsComposeGmailApiFlow](https://github.com/FlowCrypt/flowcrypt-android/blob/master/FlowCrypt/src/androidTest/java/com/flowcrypt/email/ui/gmailapi/EncryptedForwardOfEncryptedMessageWithOriginalAttachmentsComposeGmailApiFlow)
+- [x] sending password-protected message + encrypted for some recipients by default method [PasswordProtectedEncryptedComposeGmailApiFlow](https://github.com/FlowCrypt/flowcrypt-android/blob/master/FlowCrypt/src/androidTest/java/com/flowcrypt/email/ui/gmailapi/PasswordProtectedEncryptedComposeGmailApiFlow)
 
 These tests are located at [androidTest/java/com/flowcrypt/email/ui/gmailapi](https://github.com/FlowCrypt/flowcrypt-android/tree/master/FlowCrypt/src/androidTest/java/com/flowcrypt/email/ui/gmailapi)
 
