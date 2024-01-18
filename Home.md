@@ -1,7 +1,5 @@
-Questions: [[App values and environment setup]]
+Basics: [[Email providers IMAP/SMTP settings]]
 
-Basics: [[core functionality]] - [[design]] - [[explaining screens]] - [[Email providers IMAP/SMTP settings]]
+Main APIs: [[attester.flowcrypt.com]]
 
-Main APIs: [[attester.cryptup.io]] - [[api.cryptup.io]] - [[smtp/imap]]
-
-Js: [[JavaScript functions and specs]]
+Tests: [[Compose a message]]
