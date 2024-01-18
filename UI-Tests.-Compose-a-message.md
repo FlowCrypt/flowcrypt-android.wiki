@@ -1,3 +1,5 @@
+These tests are very important. They test one of the main functionality of the app - sending a message.
+
 Here is a list of the covered cases:
 
 - [x] sending a standard message [StandardComposeGmailApiFlow](https://github.com/FlowCrypt/flowcrypt-android/blob/master/FlowCrypt/src/androidTest/java/com/flowcrypt/email/ui/gmailapi/StandardComposeGmailApiFlow)
