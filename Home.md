@@ -2,4 +2,4 @@ Basics: [[Email providers IMAP/SMTP settings]]
 
 Main APIs: [[attester.flowcrypt.com]]
 
-Tests: [[Compose a message]]
+Tests: [[UI Tests. Compose a message]]
